@@ -51,7 +51,7 @@ def pobieranie_danych_berlin():
     print(df.head())
 
     # zapisuje tabelę do pliku csv
-    os.makedirs("data/raw", exist_ok=True)
+    os.makedirs("data/surowe", exist_ok=True)
     df.to_csv("data/surowe/surowe_dane.csv", index=False)
     print("✅ Dane zapisane do data/surowe/surowe_dane.csv")
     return df  

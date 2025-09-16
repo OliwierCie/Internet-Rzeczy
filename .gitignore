@@ -214,3 +214,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#daje ktore pliki nie sa przerzucane do gita
